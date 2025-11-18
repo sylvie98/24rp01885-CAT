@@ -43,8 +43,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         } else {
             $error_message = "Registration Failed";
         }
+      }
     }
-}
 ?>
 
 <!DOCTYPE html>
@@ -113,3 +113,5 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     </form>
 </body>
 </html>
+
+  
